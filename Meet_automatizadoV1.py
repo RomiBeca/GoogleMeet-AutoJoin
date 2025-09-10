@@ -2,6 +2,7 @@ import webbrowser
 import time
 import pyautogui
 
+
 # Coordenadas
 popup_x, popup_y = 1000, 205
 boton_unirse_x, boton_unirse_y = 1060, 443
@@ -10,7 +11,7 @@ chat_x, chat_y = 1283, 685
 chat_esc_x, chat_esc_y = 1025, 610
 
 # Abrir Meet
-meet_link = "https://meet.google.com/cqc-iboi-xzu"
+meet_link = ""
 webbrowser.open(meet_link)
 time.sleep(15)  # Esperar que cargue
 
